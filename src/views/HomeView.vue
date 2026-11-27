@@ -160,11 +160,11 @@ onBeforeUnmount(() => {
               </p>
               <ul class="interest-list">
                 <li>
-                  <span style="font-weight: 600;">3D Perception &amp; Spatial Understanding.</span>
+                  <span style="font-weight: 600;">3D Perception &amp; Spatial Memory.</span>
                   <span>
                     Developing real-time 3D perception models for scene reconstruction and understanding from
-                    visual streams. Building structured 3D representations and memories that multimodal models
-                    can readily use for spatial reasoning and navigation.
+                    visual streams. Exploring how to build and maintain spatial memory that multimodal models
+                    can readily incorporate and use.
                   </span>
                 </li>
                 <li style="margin-top: 4px;">

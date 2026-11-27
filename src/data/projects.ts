@@ -4,6 +4,25 @@ type Project = Publication
 
 const projects: Project[] = [
   {
+    title: "LingBot-Navi: Scene-aware Navigation with Spatial Memory",
+    authors: "<b>Robbyant Team</b>",
+    time: "2026.11",
+    img_path: "/projects/lingbot-navi/navigation.webp",
+    img_alt: "LingBot-Navi predicts a route through a remembered 3D scene, shown alongside the first-person view at the destination",
+    description: "We build reusable, continually updated 3D spatial memory by anchoring visual features to scene geometry. Integrated with a vision-language model, this memory supports object grounding, image localization, spatial question answering, and route prediction.",
+    submit_status: "<span class='venue-chip'>Technical Report 2026</span>",
+    link: "https://technology.robbyant.com/lingbot-navi",
+    page: "https://technology.robbyant.com/lingbot-navi",
+    code: "https://github.com/Robbyant/lingbot-navi",
+    github_repo: "Robbyant/lingbot-navi",
+    github_stars: 82,
+    other_links: {
+      "Report": "https://github.com/Robbyant/lingbot-navi/blob/main/tech_report/Scene-aware%20Navigation%20with%20Spatial%20Memory.pdf",
+      "Model": "https://huggingface.co/robbyant/lingbot-navi",
+      "Dataset": "https://huggingface.co/datasets/robbyant/LingBot-Navi",
+    },
+  },
+  {
     title: "UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation",
     authors: "Jiancheng Pan*, <b>Yuzheng Liu*</b>, Hengyuan Cao*, Qiyuan Zhang*, et al.",
     time: "2026.11",
