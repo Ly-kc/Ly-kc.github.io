@@ -2,7 +2,7 @@ interface Experience {
 	period: string;
 	organization: string;
 	role: string;
-	description: string;
+	description?: string;
 	mentor?: { name: string; url: string };
 	badge: string;
 	logo: string;
@@ -14,7 +14,6 @@ const experiences: Experience[] = [
 		period: "2026.04 - Present",
 		organization: "the Interactive Intelligence Lab at Ant Research",
 		role: "Research Intern",
-		description: "Research on interactive video generation models.",
 		mentor: { name: "Yangyan Li", url: "https://yangyan.li/" },
 		badge: "Ant",
 		logo: "/logos/ant-group.svg",
