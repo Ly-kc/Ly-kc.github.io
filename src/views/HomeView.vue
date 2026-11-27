@@ -266,7 +266,13 @@ onBeforeUnmount(() => {
               <p class="experience-period">{{ experience.period }}</p>
               <h3 class="experience-organization">{{ experience.organization }}</h3>
               <p class="experience-role">{{ experience.role }}</p>
-              <p class="experience-description">{{ experience.description }}</p>
+              <p class="experience-description">
+                {{ experience.description }}
+                <template v-if="experience.mentor">
+                  Mentored by
+                  <a :href="experience.mentor.url" target="_blank" rel="noopener noreferrer">{{ experience.mentor.name }}</a>.
+                </template>
+              </p>
             </div>
           </div>
         </div>
